@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drift-lab"
+version = "0.1.0"
+description = "Zero-dependency distribution drift detection CLI (PSI, KS, Jensen-Shannon, Wasserstein)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["data-drift", "psi", "kolmogorov-smirnov", "ml-monitoring"]
+
+[project.scripts]
+drift-lab = "drift_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["drift_lab*"]
